@@ -10,6 +10,7 @@ This is the **English edition** of the Korean original, translated from Korean w
 |---|---|
 | Original title | 게임 기획 실무에서 바로 쓰는 AI·클로드 코드 활용법 |
 | Authors | Minsoo Lee (이민수) · Jihee Jo (조지희) |
+| Translation | Jihee Jo (조지희) |
 | Review | Jihee Jo (조지희) |
 | Original publisher | BOOKK Co., Ltd. (Korean print edition) |
 | Original published | June 11, 2026 |

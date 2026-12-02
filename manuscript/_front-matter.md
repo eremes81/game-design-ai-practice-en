@@ -13,7 +13,7 @@ version: v3
 
 The 304 rules, 48 tools, and automation systems that a director with 24 years in the industry actually ran on a mid-sized (10–50 person) team — exactly as they were used
 
-By Minsoo Lee and Jihee Jo · Reviewed by Jihee Jo · 2026
+By Minsoo Lee and Jihee Jo · Translated by Jihee Jo · Reviewed by Jihee Jo · 2026
 
 > Everything in this book is current as of the **first half of 2026**. Pricing, models, and features of AI tools change quickly, so please check each official page for the latest figures and installation steps.
 
@@ -25,6 +25,7 @@ This book is released free of charge, in the hope that it will be read widely. B
 
 - **License**: Creative Commons **Attribution-NonCommercial-ShareAlike 4.0** (CC BY-NC-SA 4.0)
 - **Original authors**: Minsoo Lee (이민수) and Jihee Jo (조지희), 2026
+- **Translation**: Jihee Jo (조지희)
 - **Review**: Jihee Jo (조지희)
 - **Canonical edition**: `https://eremes81.github.io/game-design-ai-practice` (the author's GitHub Pages — the canonical edition, under the author's editorial control)
 

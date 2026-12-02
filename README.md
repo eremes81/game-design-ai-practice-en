@@ -251,6 +251,7 @@ In the spirit of this book's honesty-first principle, here is exactly how this e
 | | |
 |---|---|
 | Authors | Minsoo Lee (이민수) · [LinkedIn](https://www.linkedin.com/in/min-soo-lee-a2632367/) · Jihee Jo (조지희) |
+| Translation | Jihee Jo (조지희) |
 | Review | Jihee Jo (조지희) |
 | Publisher | BOOKK · paperback & PDF eBook / uPaper · EPUB eBook (Korean) |
 | ISBN | 979-11-12-21479-9 |
